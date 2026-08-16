@@ -62,5 +62,5 @@ The game contains 5 predefined words and does not require any external files or 
 
 ```bash
 
-python hangman.pys
+python hangman.py
 
